@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@600;700&family=PT+Sans:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background: #e8e6e1;
+  color: #000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer components {
+  .link-hover {
+    @apply no-underline transition-colors duration-200 hover:text-[#5A5A5A];
+  }
+
+  .news-heading {
+    font-family: 'Open Sans', 'PT Sans', sans-serif;
+    font-weight: 600;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .footer-logo-wrap img {
+    width: 168px;
+    height: 78px;
+    border-radius: 33px;
+    box-shadow: 28.38px 24.55px 4.53px 0 rgba(65, 93, 0, 0.1);
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
+  }
+
+  .footer-logo-wrap:hover img {
+    box-shadow: 14.19px 12.27px 4.53px 0 rgba(65, 93, 0, 0.1);
+  }
+}
